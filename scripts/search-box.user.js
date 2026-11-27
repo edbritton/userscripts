@@ -10,6 +10,7 @@ const search_boxes = [
 	"input[type='search']",
 	"[role='searchbox']",
 	"input[name='q']",
+	"input[aria-label='Search']",
 ].join(", ");
 
 document.querySelectorAll(search_boxes).forEach((element) => {
