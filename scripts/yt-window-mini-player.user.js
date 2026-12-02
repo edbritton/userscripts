@@ -1,9 +1,14 @@
 // ==UserScript==
 // @name        YouTube window mini player
 // @description Hide top bar, and fill video to window when playing. Perfect for putting videos in a corner of the screen.
+// @author      Ed Britton
+// @homepage    https://edbritton.com/userscripts
+// @downloadURL https://edbritton.com/userscripts/scripts/yt-window-mini-player.user.js
+// @updateURL   https://edbritton.com/userscripts/scripts/yt-window-mini-player.user.js
+// @supportURL  https://github.com/edbritton/userscripts/issues
 // @match       *://www.youtube.com/*
 // @exclude     *://music.youtube.com/*
-// @version     1.0.12
+// @version     1.0.13
 // @run-at      document-start
 // @grant       none
 // ==/UserScript==
