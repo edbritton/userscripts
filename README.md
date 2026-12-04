@@ -50,6 +50,7 @@ Some of the Userscripts will work until WebKit, HTML, or CSS is changed -- so ar
 | [Smartlink banners] | Add smartlink banners if possible. |  JS  |
 | [Video fill toggle] | Auto-fill fullscreen videos (like iPhone pinch). Press 'z' or click floating button to toggle fill/contain. |  JS  |
 | [Wiki system fonts] | Use the nicer default UI fonts. |  CSS  |
+| [YouTube clear search] | Clears the search box on results pages and shows the current query as its placeholder. |  JS  |
 | [YouTube window mini player] | Hide top bar, and fill video to window when playing. Perfect for putting videos in a corner of the screen. |  JS  |
 
 [Dark title bar for movies]: scripts/dark-title-bar-for-movies.user.js
@@ -64,4 +65,5 @@ Some of the Userscripts will work until WebKit, HTML, or CSS is changed -- so ar
 [Smartlink banners]: scripts/smartlinks.user.js
 [Video fill toggle]: scripts/video-fill-toggle.user.js
 [Wiki system fonts]: scripts/wiki.user.css
+[YouTube clear search]: scripts/yt-clear-search.user.js
 [YouTube window mini player]: scripts/yt-window-mini-player.user.js
