@@ -43,7 +43,7 @@ Some of the Userscripts will work until WebKit, HTML, or CSS is changed -- so ar
 | [DuckDuckGo fit page width] | Keep DuckDuckGo results contained within the page bounds. |  CSS  |
 | [DuckDuckGo font] | I know you can change the font on the site, but then it breaks auto-darkmode |  CSS  |
 | [YouTube Hide Shorts] | Hide Shorts navigation, search filters, and shelves on YouTube in multiple languages |  JS  |
-| [Home Assistant Fira Code] | Use Fira Code font in Home Assistant's YAML editor. |  CSS  |
+| [Home Assistant Fira Code] | Use Fira Code font in Home Assistant's YAML editor. |  JS  |
 | [Make WebApp] | Bookmark a normal site like a PWA on iOS. |  JS  |
 | [Prusa themes] | Auto dark theme. Sets Prusa sites titlebar to Prusa orange. |  JS  |
 | [Search boxes] | Tries to make all search boxes behave themselves, and adds a "/" hotkey. |  JS  |
@@ -58,7 +58,7 @@ Some of the Userscripts will work until WebKit, HTML, or CSS is changed -- so ar
 [DuckDuckGo fit page width]: scripts/ddg-fit-width.user.css
 [DuckDuckGo font]: scripts/ddg-font.user.css
 [YouTube Hide Shorts]: scripts/hide-shorts.user.js
-[Home Assistant Fira Code]: scripts/homeassistant-fira-code.user.css
+[Home Assistant Fira Code]: scripts/homeassistant-fira-code.user.js
 [Make WebApp]: scripts/make-webapp.user.js
 [Prusa themes]: scripts/prusa-themes.user.js
 [Search boxes]: scripts/search-box.user.js
